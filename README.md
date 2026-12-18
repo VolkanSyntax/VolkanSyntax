@@ -37,8 +37,8 @@
 
 #
 #### Hallo! Ich bin Volkan Yücel.
-Ich arbeite bei **KaufpackvGmbH** als **stellvertretender Geschäftsführer, IT-Spezialist und Kundenberater**.
-Ich unterstütze die Geschäftsführung und verbinde meine Arbeit im IT-Bereich mit der persönlichen Kundenberatung.
+Ich arbeite bei **Kaufpack GmbH** als **IT-Spezialist und Kundenberater**.
+Ich unterstützeim IT-Bereich mit der persönlichen Kundenberatung.
 Darüber hinaus beschäftige ich mich mit der Entwicklung von Android- und iOS-Apps sowie mit UI/UX-Design. Meine Weiterbildung am **Syntax Institut** habe ich abgeschlossen und baue meine Kenntnisse in Kotlin, Swift, SwiftUI und Figma kontinuierlich aus.
 
 #
